@@ -21,34 +21,38 @@ body{
   
 }
 
-#mcards{
+#mecards{
   display:grid;
   grid-template-columns:repeat(3,1fr) ;
   gap:40px;
+  text-align: center;
 }
 
 #rcards{
   display: grid;
   grid-template-columns: repeat(2,1fr);
   gap: 40px;
+  text-align: center;
 }
 
-#mcards{
+#macards{
   display: grid;
   grid-template-columns: repeat(3,1fr);
   gap:40px;
+  text-align: center;
 }
 
 #scards{
   display: grid;
   grid-template-columns: repeat(4,1fr);
   gap: 40px;
+  text-align: center;
 }
 
 img{
     max-width: 100%;
     max-height: 75%;
-
+  
 }
 
 dt{
@@ -72,23 +76,7 @@ dt{
   text-transform: capitalize;
 }
 
-.card1{
-  text-align: center;
-   grid-column: 1;
-   grid-row: 3;  
-}
 
-.card2{
-  text-align: center;
-  grid-column: 2;
-  grid-row: 3;
-}
-
-.card3{
-  text-align: center;
-  grid-column: 3;
-  grid-row: 3;
-}
 
  
 
