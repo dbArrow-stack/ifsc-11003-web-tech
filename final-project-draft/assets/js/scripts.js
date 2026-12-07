@@ -3,7 +3,7 @@ $(document).ready(function() {
     $('.fade').slick({
       dots: true,
       infinite: true,
-      speed: 500,
+      speed: 1000,
       fade: true,
       slide: 'div',
       cssEase: 'linear',
@@ -11,5 +11,6 @@ $(document).ready(function() {
       autoplaySpeed: 2000
     });
 
+    
 
 });
