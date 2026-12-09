@@ -121,5 +121,24 @@ dt{
   gap:40px;
   text-align: center;
 }
+  #mecards{
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap: 40px;
+  text-align: center;
+}
 
+  #rcards{
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+  #scards{
+  display: grid;
+  grid-template-columns: repeat(1,1fr);
+  gap: 40px;
+  text-align: center;
+  }
 }
