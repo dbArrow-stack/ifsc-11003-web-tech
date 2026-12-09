@@ -113,8 +113,6 @@ dt{
 
 @media screen and (max-width:500px){
 
-  /* body{background:red;} */
-
 #macards{
   display: grid;
   grid-template-columns: repeat(1,1fr);
