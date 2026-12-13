@@ -115,6 +115,20 @@ dt{
     background-color: #000;
 }
 
+footer a{
+  text-align: center;  
+  background-color: rgb(250, 235, 215);
+  display: block;
+  border-radius:10px;
+  border:10px inset #470200;
+  text-shadow: 1px 1px #400731;
+}
+footer a:hover{
+    transition: 1.8s;
+    color:gold;
+    background-color: #000;
+}
+
 .slick-autoplay-toggle-button,
 .slick-prev .slick-prev-icon, .slick-next .slick-next-icon,
 .slick-dots li button .slick-dot-icon,
