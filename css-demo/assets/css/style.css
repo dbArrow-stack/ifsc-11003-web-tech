@@ -111,7 +111,7 @@ header.primary nav ul li a{
   display: block;
   border-radius:80px;
   border:10px groove #fff;
-  transition: .7s;
+  transition: 2s;
 }
 
 header.primary nav ul li a:hover{
